@@ -1,51 +1,62 @@
-# Pomegranate Ecosystem — Service Registry
+# Rumman Ecosystem — Service Registry
 # Lemon reads this file to know which services to manage.
+# `dir` is relative to `base_dir` (workspace root where the service repos live).
 
-[services.mangosteen]
-name = "Mangosteen"
-dir = "../mangosteen"
-port = 4000
+base_dir = ".."
+
+[services.sanca]
+name = "Sanca"
+dir = "sanca"
+port = 8080
 command = "make dev"
-emoji = "🥭"
+migrate = "make migrate"
+emoji = "🔐"
 
 [services.salak]
 name = "Salak"
-dir = "../salak"
-port = 8000
+dir = "salak"
+port = 4002
 command = "make dev"
+migrate = "make migrate"
 emoji = "🐍"
 
 [services.orange]
 name = "Orange"
-dir = "../orange"
-port = 8001
+dir = "orange"
+port = 4003
 command = "make dev"
+migrate = "make migrate"
 emoji = "🍊"
-
-[services.lime]
-name = "Lime"
-dir = "../lime"
-port = 8003
-command = "make dev"
-emoji = "🍋"
 
 [services.granate]
 name = "Granate"
-dir = "../granate"
-port = 8002
-command = "cargo run"
+dir = "granate"
+port = 4004
+command = "make run"
+migrate = "make migrate"
 emoji = "🍎"
+
+[services.lime]
+name = "Lime"
+dir = "lime"
+port = 4005
+command = "make dev"
+migrate = "make migrate"
+emoji = "🍋"
+
+[services.belimbing]
+name = "Belimbing"
+dir = "belimbing"
+port = 4006
+command = "make dev"
+migrate = "make migrate"
+emoji = "⭐"
 
 [services.pome]
 name = "Pome"
-dir = "../pome"
+dir = "pome"
 port = 4021
 command = "bun run dev"
 emoji = "💻"
 
-[services.duku]
-name = "Duku"
-dir = "../duku"
-port = 8004
-command = "bun run dev"
-emoji = "🔍"
+# duwet-ref / duku-ref are historical references, not part of the active stack.
